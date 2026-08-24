@@ -1,1 +1,2 @@
 This is a file to check the login authentication.
+Updated to check git status.
